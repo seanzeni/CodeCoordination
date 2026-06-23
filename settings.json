@@ -1,0 +1,160 @@
+{
+  "window_title": "Mainframe Export Tool",
+  "window_size": "1500x900",
+  "theme": "dark",
+  "color_theme": "blue",
+  "default_input_file": "input.xlsx",
+  "default_input_folder": ".",
+  "default_output_file": "output.txt",
+  "ui": {
+    "min_threads": 1,
+    "max_threads": 20,
+    "allowed_themes": [
+      "dark",
+      "light"
+    ],
+    "card_border_width": 1,
+    "card_border_dark": "#555555",
+    "card_border_light": "#D0D0D0",
+    "card_color_dark": "#2B2B2B",
+    "card_color_light": "#F2F2F2"
+  },
+  "reports": {
+    "include_empty_reports_default": false
+  },
+  "required_columns": [
+    "Release",
+    "DSN ID",
+    "Submitter",
+    "Project",
+    "Overlap",
+    "Element",
+    "Type",
+    "Subsys",
+    "SS Region",
+    "System",
+    "Act Rgn",
+    "Application",
+    "Package",
+    "Area",
+    "Service"
+  ],
+  "workload": {
+    "default_thread_count": 1,
+    "type_categories": {
+      "JCL": [
+        "JCL"
+      ],
+      "NON_COMPILE": [
+        "PROC",
+        "PARM",
+        "CARD",
+        "CNTL",
+        "SYSIN"
+      ],
+      "COBOL": [
+        "COBOL",
+        "CBL",
+        "COPYBOOK"
+      ],
+      "APS": [
+        "APS"
+      ],
+      "X_ELEMENTS": [
+        "X",
+        "XML",
+        "XMIT"
+      ],
+      "LINKDECK": [
+        "LINK",
+        "LNK",
+        "LINKDECK"
+      ]
+    },
+    "types_per_hour": {
+      "QUAL": {
+        "JCL": 30,
+        "NON_COMPILE": 20,
+        "COBOL": 8,
+        "APS": 6,
+        "X_ELEMENTS": 10,
+        "LINKDECK": 12
+      },
+      "PROD": {
+        "JCL": 30,
+        "NON_COMPILE": 20,
+        "COBOL": 8,
+        "APS": 6,
+        "X_ELEMENTS": 10,
+        "LINKDECK": 12
+      }
+    }
+  },
+  "selection_rules": {
+    "overlap_selectable": false,
+    "duplicate_selectable": false,
+    "missing_ndvr_selectable": false,
+    "archive_in_qual_selectable": false,
+    "potential_missing_archive_selectable": false,
+    "potential_missing_program_move_selectable": true,
+    "inventory_not_in_release_selectable": true,
+    "inventory_when_sql_no_inventory_selectable": true,
+    "sql_expected_inventory_missing_selectable": false,
+    "effort_release_mismatch_selectable": true,
+    "do_not_move_selectable": false,
+    "already_in_environment_selectable": false,
+    "marked_already_there_missing_selectable": true,
+    "potential_archive_without_replacement_selectable": true,
+    "highly_likely_missing_program_move_selectable": false
+  },
+  "type_archive_pairs": [
+    [
+      "OAPS",
+      "OCOB"
+    ],
+    [
+      "XAPS",
+      "XCOB"
+    ]
+  ],
+  "status_markers": {
+    "marker_columns": [
+      "Package"
+    ],
+    "do_not_move": [
+      "DO NOT MOVE",
+      "DONOTMOVE",
+      "DONT MOVE",
+      "DON'T MOVE",
+      "NO MOVE"
+    ],
+    "already_in_prod": [
+      "PROD"
+    ],
+    "already_in_qual": [
+      "QUAL"
+    ]
+  },
+  "database": {
+    "driver": "ODBC Driver 17 for SQL Server",
+    "server": "db,1433",
+    "database": "RSET",
+    "trusted_connection": true
+  },
+  "files": {
+    "default_input_file": "input.xlsx",
+    "default_input_folder": ".",
+    "default_ndvr_file": "mainframe_location.txt",
+    "default_output_file": "output.txt",
+    "remember_last_used_files": true,
+    "prompt_for_missing_ndvr": false
+  },
+  "runtime": {
+    "save_on_exit": true,
+    "last_release": "",
+    "last_mode": "PROD",
+    "last_theme": "dark",
+    "last_thread_count": 1,
+    "last_output_folder": ""
+  }
+}

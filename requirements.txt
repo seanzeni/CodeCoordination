@@ -1,0 +1,7 @@
+customtkinter
+pandas
+openpyxl
+pyodbc
+reportlab
+pytest
+pyinstaller
